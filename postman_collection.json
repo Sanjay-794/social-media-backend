@@ -1,0 +1,34 @@
+{
+  "info": {
+    "_postman_id": "3cd4072c-48e4-404b-aa53-c80e71e88467",
+    "name": "Social Media Backend APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28132441"
+  },
+  "item": [
+    {
+      "name": "add comment",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "create post",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "like post",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
